@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Appointment - AutoMob-Mechanic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">AutoMob-Mechanic</a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="booking.html" class="nav-link">Booking</a>
+                    <a href="mailto:contact@automob.co.in" class="nav-link">contact@automob.co.in</a>
+                </div>
+            </div>
+        </nav>
+        <hr class="nav-divider">
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Schedule Appointment</h1>
+                <p>Choose your preferred date and location for service</p>
+            </div>
+        </section>
+
+        <section class="appointment-form-section">
+            <div class="container">
+                <form id="appointmentForm" class="appointment-form" action="booking-success.html" method="POST" autocomplete="off" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="state">State *</label>
+                            <input type="text" id="state" name="state" list="states" required>
+                            <datalist id="states">
+                                <option value="Assam">
+                                <option value="Bihar">
+                                <option value="Gujarat">
+                                <option value="Goa">
+                                <option value="Karnataka">
+                                <option value="Kerala">
+                                <option value="Maharashtra">
+                                <option value="Rajasthan">
+                                <option value="Tamil Nadu">
+                                <option value="Uttar Pradesh">
+                                <option value="West Bengal">
+                                <option value="Delhi">
+                                <option value="Punjab">
+                                <option value="Haryana">
+                                <option value="Madhya Pradesh">
+                            </datalist>
+                            <span class="error-message" id="stateError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <input type="text" id="city" name="city" required>
+                            <span class="error-message" id="cityError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentDate">Appointment Date *</label>
+                            <input type="date" id="appointmentDate" name="appointmentDate" required>
+                            <span class="error-message" id="appointmentDateError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="sendNotification" name="sendNotification" required>
+                                <label for="sendNotification">Send Notification *</label>
+                            </div>
+                            <span class="error-message" id="sendNotificationError"></span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="address">Address *</label>
+                            <textarea id="address" name="address" rows="4" required placeholder="Enter your complete address for service pickup/drop-off"></textarea>
+                            <span class="error-message" id="addressError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">Book</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <hr class="footer-divider">
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoMob-Mechanic</h3>
+                    <p>Professional auto service and repair solutions for all your automotive needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="booking.html">Book Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@automob.co.in</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoMob-Mechanic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="appointment.js"></script>
+</body>
+</html>

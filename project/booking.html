@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service - AutoMob-Mechanic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">AutoMob-Mechanic</a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="booking.html" class="nav-link active">Booking</a>
+                    <a href="mailto:contact@automob.co.in" class="nav-link">contact@automob.co.in</a>
+                </div>
+            </div>
+        </nav>
+        <hr class="nav-divider">
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Book a Service</h1>
+                <p>Schedule your vehicle service with our expert team</p>
+            </div>
+        </section>
+
+        <section class="booking-form-section">
+            <div class="container">
+                <form id="bookingForm" class="booking-form" action="appointment.html" method="POST" autocomplete="off" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="countryCode">Country Code *</label>
+                            <select id="countryCode" name="countryCode" required>
+                                <option value="code" selected disabled>Select Code</option>
+                                <option value="+213">+213 (Algeria)</option>
+                                <option value="+91">+91 (India)</option>
+                                <option value="+244">+244 (Angola)</option>
+                                <option value="+61">+61 (Australia)</option>
+                            </select>
+                            <span class="error-message" id="countryCodeError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Select Service *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="Preventive Maintenance Service">Preventive Maintenance Service</option>
+                                <option value="Body Repair Service">Body Repair Service</option>
+                                <option value="Car Care Service">Car Care Service</option>
+                            </select>
+                            <span class="error-message" id="serviceError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="carMake">Car Make *</label>
+                            <input type="text" id="carMake" name="carMake" list="carMakes" required>
+                            <datalist id="carMakes">
+                                <option value="Mahindra">
+                                <option value="Honda">
+                                <option value="Hyundai">
+                                <option value="Ford">
+                                <option value="Toyota">
+                                <option value="Nissan">
+                                <option value="Maruti Suzuki">
+                                <option value="Tata">
+                                <option value="Volkswagen">
+                                <option value="Skoda">
+                            </datalist>
+                            <span class="error-message" id="carMakeError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="carModel">Car Model *</label>
+                            <input type="text" id="carModel" name="carModel" required>
+                            <span class="error-message" id="carModelError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Fuel Type *</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="petrol" name="fuelType" value="Petrol" required>
+                                    <label for="petrol">Petrol</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="diesel" name="fuelType" value="Diesel" required>
+                                    <label for="diesel">Diesel</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="cng" name="fuelType" value="CNG" required>
+                                    <label for="cng">CNG</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="electric" name="fuelType" value="Electric" required>
+                                    <label for="electric">Electric</label>
+                                </div>
+                            </div>
+                            <span class="error-message" id="fuelTypeError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="kilometers">Kilometers Ran *</label>
+                            <input type="number" id="kilometers" name="kilometers" min="0" required>
+                            <span class="error-message" id="kilometersError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">Schedule an Appointment</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <hr class="footer-divider">
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoMob-Mechanic</h3>
+                    <p>Professional auto service and repair solutions for all your automotive needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="booking.html">Book Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@automob.co.in</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoMob-Mechanic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation - AutoMob-Mechanic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">AutoMob-Mechanic</a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="booking.html" class="nav-link">Booking</a>
+                    <a href="mailto:contact@automob.co.in" class="nav-link">contact@automob.co.in</a>
+                </div>
+            </div>
+        </nav>
+        <hr class="nav-divider">
+    </header>
+
+    <main>
+        <section class="success-page">
+            <div class="container">
+                <div class="success-content">
+                    <div class="success-icon">✅</div>
+                    <h1>Booking Confirmed!</h1>
+                    <p class="success-message">Thank you for choosing AutoMob-Mechanic. Your service booking has been successfully confirmed.</p>
+                    
+                    <div class="booking-details" id="bookingDetails">
+                        <h2>Booking Details</h2>
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <span class="label">Booking ID:</span>
+                                <span class="value" id="bookingId"></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Service:</span>
+                                <span class="value" id="selectedService"></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Vehicle:</span>
+                                <span class="value" id="vehicleInfo"></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Appointment Date:</span>
+                                <span class="value" id="appointmentDate"></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value" id="location"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="next-steps">
+                        <h2>What happens next?</h2>
+                        <div class="steps-grid">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Confirmation Email</h3>
+                                    <p>You'll receive a detailed confirmation email within 15 minutes</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Service Reminder</h3>
+                                    <p>We'll send you a reminder 24 hours before your appointment</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Service Day</h3>
+                                    <p>Our team will contact you on the scheduled date for service</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                        <a href="booking.html" class="btn btn-primary">Book Another Service</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <hr class="footer-divider">
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoMob-Mechanic</h3>
+                    <p>Professional auto service and repair solutions for all your automotive needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="booking.html">Book Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@automob.co.in</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoMob-Mechanic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="booking-success.js"></script>
+</body>
+</html>
